@@ -2,6 +2,10 @@
 
 A browser-based scientific calculator built using HTML, CSS, and JavaScript.
 
+## Live Website
+
+**[Open Scientific Calculator](https://gouthamreddy3.github.io/Scientific-Calculator/)**
+
 ## Features
 - Addition, subtraction, multiplication, and division.
 - Sine, cosine, and tangent.
@@ -32,7 +36,7 @@ A browser-based scientific calculator built using HTML, CSS, and JavaScript.
 3. Open `index.html` in a web browser.
 
 ## Deployment
-The application will be hosted using GitHub Pages.
+Hosted using GitHub Pages.
 
 ## Author
 Goutham
